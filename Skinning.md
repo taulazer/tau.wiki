@@ -1,3 +1,5 @@
+Skinning template can be found [here](https://alten.s-ul.eu/K8tW1USs.zip)
+
 ## General
 
 ### Gameplay objects
