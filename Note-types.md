@@ -38,6 +38,19 @@ These notes will appear from the centre and move towards the ring. They look lik
 
 Coming soon
 
-## Sliders (Not yet implemented)
+## Sliders
 
-Coming soon
+[[https://i.imgur.com/eTj1Bc0.png]]
+
+These notes will appear from the centre and move towards the ring. Move the paddle to the place they are going towards and hit them as they intersect the ring. To maximize score you will need to follow the slider as the path moves.
+
+*You can hit "Sliders" using the mouse left and right buttons or using the Z and X buttons in your keyboard*
+
+*And you can easily customize that keybind to another key in the settings of osu!*
+
+
+| Judgement | Score Value | Accuracy |
+| --------- | ----------- | -------- |
+| Miss      | 0           | 0%       |
+| Good      | 100         | 33.33%   |
+| Great     | 300         | 100%     |
