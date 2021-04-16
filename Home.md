@@ -1,4 +1,4 @@
-[[/Images/Tau.png]]
+[[https://alten.s-ul.eu/rdXkomwh.png]]
 
 Welcome to the Tau wiki!
 
