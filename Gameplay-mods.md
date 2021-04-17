@@ -1,7 +1,14 @@
+[[/Images/Header.png]]
+
 Mods provide different ways to enjoy gameplay. Some change speed while others change readability of the game.
 
-[[/Images/Gamemods1.png]]
-[[/Images/Gamemods2.png]]
+* Difficulty Reduction
+* * Easy
+* * No Fail
+* * Half Time
+* * Auto Hold
+* Difficulty Increase
+* * Hard Rock
 
 # Difficulty Reduction
 
