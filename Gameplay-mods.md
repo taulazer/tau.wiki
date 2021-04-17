@@ -2,18 +2,29 @@
 
 Mods provide different ways to enjoy gameplay. Some change speed while others change readability of the game.
 
-* Difficulty Reduction
-* * Easy
-* * No Fail
-* * Half Time
-* * Auto Hold
-* Difficulty Increase
-* * Hard Rock
+* [Difficulty Reduction]()
+* * [Easy]()
+* * [No Fail]()
+* * [Half Time]() / [Daycore]()
+* * [Auto Hold]()
+* [Difficulty Increase]()
+* * [Hard Rock]()
+* * [Sudden Death]()
+* * [Double Time]() / [Nightcore]()
+* * [Hidden]()
+* * [Flashlight]()
+* [Automation]()
+* * [Relax]()
+* * [Auto]()
+* [Conversion]()
+* * [Difficulty Adjust]()
+* [Fun]()
+* * [Wind up]() / [Wind down]()
 
-# Difficulty Reduction
+# [[/Images/Difficulty Reduction.png]]
 
+<img align="right" src="/Images/ez.png" width="128" alt="EZ">
  ## Easy
- [[/Images/Easy.png]]
 
  Easy mod basically makes the game easier to play by changing the following:
 
