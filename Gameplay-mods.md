@@ -96,11 +96,17 @@ Mods provide different ways to enjoy gameplay. Some change speed while others ch
 
 [[/Images/Customisation.png]]
 
-<img align="right" src="https://alten.s-ul.eu/ACLh70pW.png" width="128" alt="HD">
+<img align="right" src="https://alten.s-ul.eu/xHfIAjXq.png" width="128" alt="HD">
 
-  ## Hidden (Currently disabled)
+## Hidden
 
 Every note will fade away slowly as it get closer to it's destination until you can no longer see the note.
+
+<img align="right" src="https://alten.s-ul.eu/xHfIAjXq.png" width="128" alt="FI">
+
+## Fade In
+
+Essentially the opposite effect of Hidden.
 
 <br>
 
