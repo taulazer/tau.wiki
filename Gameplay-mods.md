@@ -40,7 +40,7 @@ Mods provide different ways to enjoy gameplay. Some change speed while others ch
 
 *Note: You can use customization in this game mod to increase the amount of lives you get in each beatmap.*
 
-[[/Images/customisation.png]]
+[[/Images/ButtonCustomisation.png]]
 
 <img align="right" src="https://alten.s-ul.eu/fsEUbClS.png" width="128" alt="NF">
 
@@ -58,7 +58,7 @@ Mods provide different ways to enjoy gameplay. Some change speed while others ch
 
 *Note: You can use customization in this game mod to decrease the speed of the beatmap even more or less.*
 
-[[/Images/customisation.png]]
+[[/Images/ButtonCustomisation.png]]
 
 <img align="right" src="https://alten.s-ul.eu/QD8C2HhL.png" width="128" alt="AH">
 
@@ -94,7 +94,7 @@ Mods provide different ways to enjoy gameplay. Some change speed while others ch
 
   *Note: You can use customization in this game to increase the speed of the beatmap even more or less.*
 
-[[/Images/customisation.png]]
+[[/Images/ButtonCustomisation.png]]
 
 <img align="right" src="https://alten.s-ul.eu/xHfIAjXq.png" width="128" alt="HD">
 
@@ -196,6 +196,6 @@ And you can play around with each of the following options:
   *3. Adjust Pitch.*
 
 
-[[/Images/customisation.png]]
+[[/Images/ButtonCustomisation.png]]
 
 [[/Images/WindUpWindDown.png]]
