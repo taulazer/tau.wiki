@@ -1,6 +1,6 @@
 [[https://alten.s-ul.eu/rdXkomwh.png]]
 
-Welcome to the Tau wiki!
+# Welcome to the Tau wiki!
 
 Thank you for showing interest in Tau.
 
