@@ -1,6 +1,6 @@
 # Nyx
 
-<img align="right" src="https://alten.s-ul.eu/hFVKIw3h.png" width="512" alt="Nyx">
+<img align="right" src="https://alten.s-ul.eu/hFVKIw3h.png" width="256" alt="Nyx">
 
 Tau's official mascot. Nyx is a serious bounty hunter that is slicing note beats to receive money. She's always ready to fight, no matter the time. Tactile, always one step ahead of everyone and loves leading 'people' astray. She doesn't have a defined purpose besides fending off beats, so she finds her lack of goal frustrating.
 
