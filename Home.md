@@ -1,4 +1,4 @@
-![](https://alten.s-ul.eu/rdXkomwh.png) 
+![](https://alten.s-ul.eu/pRr7vj6C.png) 
 
 <div align="center" style="color: white">
 
