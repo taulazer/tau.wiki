@@ -9,7 +9,7 @@ She practices slicing beats day in, day out, it's essentially her routine at thi
 ###### Fun little note: the star rating of each beatmap determines what kind of people she's fighting (e.g. >4* are gang members, >6* are the police force, >8* are military force)
 
 ## Combat style
-Nyx has a device where she can control her scythe in a fixed radius, she has to throw it (almost something like Thor's hammer).
+Nyx has a device where she can control her scythe in a fixed radius, she has to throw it (almost something like Mjölnir where it boomerangs back at will).
 
 Her scythe is a similar scythe used in Tau, where it's considered as a double scythe but both of the blades are on one side, meaning she can only slice enemies in a single direction. She can however wield it through the center hole and spin the scythe that way.
 
