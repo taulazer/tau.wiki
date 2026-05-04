@@ -15,8 +15,5 @@ Her scythe is a similar scythe used in Tau, where it's considered as a double sc
 
 As seen in the image, the scythe can also retract into a smaller scythe, or can be converted into a single-blade scythe
 
-## Story
-More to come in the future! Stay tuned!
-
 ## References
 If you ever wanted to draw Nyx for yourself, We have packaged a [collection](https://alten.s-ul.eu/HttaMcSw.zip) of images for you to use.
